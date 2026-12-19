@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Graphic Design Gallery — Jathniel Rei D. Carbonell</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <div class="ambient-glow" aria-hidden="true"></div>
+
+    <!-- Sticky Glass Navbar -->
+    <nav class="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="logo">JRC<span>.dev</span></a>
+            <div class="nav-links">
+                <a href="index.html#projects">&larr; Back to Portfolio</a>
+                <a href="index.html#contact">Contact</a>
+                <button id="theme-toggle" aria-label="Toggle color theme">☀️</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Gallery Header -->
+        <header class="gallery-header">
+            <p class="eyebrow">Visual Showcase</p>
+            <h1><span class="gradient-text">Graphic Design Gallery</span></h1>
+            <p class="subtitle">
+                A collection of promotional graphics, social media carousels, branding concepts, and custom digital
+                visual mockups.
+            </p>
+
+            <!-- Gallery Category Filter -->
+            <div class="filter-group" role="group" aria-label="Filter designs">
+                <button class="filter-btn active" data-filter="all">All Designs</button>
+                <button class="filter-btn" data-filter="branding">Social &amp; Branding</button>
+                <button class="filter-btn" data-filter="posters">Posters &amp; Layouts</button>
+                <button class="filter-btn" data-filter="mockups">Visual Mockups</button>
+            </div>
+        </header>
+
+        <!-- Gallery Grid -->
+        <section class="gallery-section">
+            <div class="project-grid gallery-grid">
+                <!-- Design Item 1 -->
+                <article class="card gallery-item" data-category="branding">
+                    <!-- Replace div below with: <img src="assets/designs/design-1.jpg" class="gallery-img" alt="Social Media Carousel" /> -->
+                    <div class="gallery-placeholder">
+                        <span class="preview-icon">🖼️</span>
+                        <span class="preview-title">Design Slot 01</span>
+                        <span class="preview-hint">assets/designs/design-1.jpg</span>
+                    </div>
+                    <div class="gallery-meta">
+                        <span class="badge accent-badge">Social &amp; Branding</span>
+                        <h3>Promotional Carousel Series</h3>
+                        <p>Multi-slide visual storytelling and product highlight graphics tailored for social media
+                            engagement.</p>
+                    </div>
+                </article>
+
+                <!-- Design Item 2 -->
+                <article class="card gallery-item" data-category="posters">
+                    <!-- Replace div below with: <img src="assets/designs/design-2.jpg" class="gallery-img" alt="Event Poster Layout" /> -->
+                    <div class="gallery-placeholder">
+                        <span class="preview-icon">🖼️</span>
+                        <span class="preview-title">Design Slot 02</span>
+                        <span class="preview-hint">assets/designs/design-2.jpg</span>
+                    </div>
+                    <div class="gallery-meta">
+                        <span class="badge accent-badge">Posters &amp; Layouts</span>
+                        <h3>Event &amp; Campaign Poster</h3>
+                        <p>Typography-driven promotional poster balancing visual hierarchy, contrast, and clean layout
+                            alignment.</p>
+                    </div>
+                </article>
+
+                <!-- Design Item 3 -->
+                <article class="card gallery-item" data-category="mockups">
+                    <!-- Replace div below with: <img src="assets/designs/design-3.jpg" class="gallery-img" alt="Custom Visual Mockup" /> -->
+                    <div class="gallery-placeholder">
+                        <span class="preview-icon">🖼️</span>
+                        <span class="preview-title">Design Slot 03</span>
+                        <span class="preview-hint">assets/designs/design-3.jpg</span>
+                    </div>
+                    <div class="gallery-meta">
+                        <span class="badge accent-badge">Visual Mockups</span>
+                        <h3>Automotive &amp; Custom Styling Concept</h3>
+                        <p>Digital photo manipulation and color/wheel styling mockup created for visual concept
+                            testing.</p>
+                    </div>
+                </article>
+
+                <!-- Design Item 4 -->
+                <article class="card gallery-item" data-category="branding">
+                    <!-- Replace div below with: <img src="assets/designs/design-4.jpg" class="gallery-img" alt="Storefront Visual Identity" /> -->
+                    <div class="gallery-placeholder">
+                        <span class="preview-icon">🖼️</span>
+                        <span class="preview-title">Design Slot 04</span>
+                        <span class="preview-hint">assets/designs/design-4.jpg</span>
+                    </div>
+                    <div class="gallery-meta">
+                        <span class="badge accent-badge">Social &amp; Branding</span>
+                        <h3>E-Commerce Product Visuals</h3>
+                        <p>Clean product showcase banners and brand assets designed for online storefront presentation.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Fullscreen Image Lightbox Modal -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+        <button id="lightbox-close" class="lightbox-close" aria-label="Close preview">&times;</button>
+        <img id="lightbox-img" src="" alt="Expanded design preview" />
+        <p id="lightbox-caption"></p>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
